@@ -53,7 +53,8 @@ function card(d) {
 }
 
 export function rows(deals) {
-  if (deals.length === 0) return '<li class="empty">No deal matches these filters. Try clearing one.</li>';
+  if (deals.length === 0)
+    return '<li class="empty">No deal matches these filters. <a href="#/">Clear all filters</a> and see the full list.</li>';
   return deals.map(card).join('');
 }
 
@@ -80,6 +81,7 @@ function filterBar(f, deals) {
   <label>Store <select id="store">${storeOptions}</select></label>
   <label>Discount <select id="min">${minOptions}</select></label>
   <label>Sort <select id="sort">${sortOptions}</select></label>
+  <button type="button" class="btn ghost reset" id="reset-filters">Clear filters</button>
 </form>`;
 }
 

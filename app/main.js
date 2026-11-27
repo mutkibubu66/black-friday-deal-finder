@@ -71,6 +71,14 @@ function wireFilters(f) {
     f.sort = event.target.value;
     refresh();
   });
+  form.querySelector('#reset-filters').addEventListener('click', () => {
+    f.q = '';
+    f.category = 'all';
+    f.store = 'all';
+    f.min = 0;
+    f.sort = 'discount';
+    render();
+  });
 }
 
 function render() {

@@ -74,6 +74,8 @@ main { max-width: 1080px; margin: 0 auto; padding: 1rem 1.25rem 2rem; }
 
 .filters input[type="search"] { min-width: 15rem; }
 
+.filters .reset { align-self: end; padding: 0.5rem 0.85rem; cursor: pointer; }
+
 .count { color: #c9bfae; margin: 0.6rem 0 0.9rem; }
 
 .deals {
